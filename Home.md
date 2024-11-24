@@ -1,1 +1,1 @@
-Welcome to the dorm.lua wiki!
+Welcome to the `word.lua` wiki!
