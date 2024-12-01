@@ -2,18 +2,24 @@
 
 #### Builtin
 
-- [UI](#): Handles UI coordination, custom highlighting, etc.
-  - [Conceal](#)
-  - [Highlight `(hl)`](#)
-- [LSP](#): Handles LSP operations on markdown files designated for `jot`.
-  - [CodeActions `actions`](#): Handles CodeActions.
-  - [CodeLens `lens`](#): Handles CodeLens.
-- [Note](#): Handles periodic notes and note captures.
-- [Workspace](#): Handles division of workspaces.
-- [Code](#): Handles the inline evaluation of codeblocks, editing, and saving snippets.
-- [Log](#): Handles tracking and storage of data.
-- [Data](#): Handles database and datastore operations.
-- [Cmd](#): Handles commands and subcommands specified by other modules and by the user.
+- [`ui`](#):
+  - [`ui.conceal`](#)
+  - [`ui.hl`](#)
+- [`lsp`](#): Handles LSP operations on markdown files designated for `jot`.
+  - [`lsp.actions`](#)
+  - [`lsp.lens`](#)
+  - [`lsp.commands`](#)
+  - [`lsp.semantic`](#)
+- [`note`](#)
+- [`workspace`](#)
+- [`code`](#)
+  - [`code.run`](#)
+  - [`code.snippet`](#)
+- [`log`](#)
+- [`data`](#)
+- [`cmd`](#)
+- [`edit`](#)
+- [`link`](#)
 
 ***
 
