@@ -6,10 +6,16 @@
 - [Note](#)
 - [Workspace](#)
 
+***
+
 #### Building your own
 
 - [Getting started](#)
 
+***
+
 #### Community
 
-- `...` (Please shoot us a message to add yours!)
+- `...` 
+
+(Please shoot us a message to add yours!)
