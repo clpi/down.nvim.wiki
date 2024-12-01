@@ -18,4 +18,4 @@
 
 - `...` 
 
-(Please shoot us a message to add yours!)
+(Please [send us a message](#) to add yours!)
