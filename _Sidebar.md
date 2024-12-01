@@ -20,6 +20,8 @@
 #### Building your own
 
 - [Getting started](#)
+- [Best practices](#)
+- [Module templates](#) `todo`
 
 ***
 
