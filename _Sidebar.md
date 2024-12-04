@@ -1,33 +1,24 @@
-### Modules
+## Modules
 
-#### Builtin
+### Building your own
 
-- [`ui`](#):
-  - [`ui.conceal`](#)
-  - [`ui.hl`](#)
-- [`lsp`](#): Handles LSP operations on markdown files designated for `jot`.
-  - [`lsp.actions`](#)
-  - [`lsp.lens`](#)
-  - [`lsp.commands`](#)
-  - [`lsp.semantic`](#)
+- [Getting started](#)
+- [Best practices](#)
+- [Module templates](#) `todo`
+
+### Builtin top-level modules
+
+- [`config`](#)
+- [`ui`](#)
+- [`lsp`](#)
 - [`note`](#)
 - [`workspace`](#)
-- [`code`](#)
-  - [`code.run`](#)
-  - [`code.snippet`](#)
+- [`integration`](#)
 - [`log`](#)
 - [`data`](#)
 - [`cmd`](#)
 - [`edit`](#)
 - [`link`](#)
-
-***
-
-#### Building your own
-
-- [Getting started](#)
-- [Best practices](#)
-- [Module templates](#) `todo`
 
 ***
 
