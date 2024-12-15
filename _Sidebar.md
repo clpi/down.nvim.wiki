@@ -14,11 +14,9 @@
 - [`note`](#)
 - [`workspace`](#)
 - [`integration`](#)
-- [`log`](#)
 - [`data`](#)
 - [`cmd`](#)
 - [`edit`](#)
-- [`link`](#)
 
 ***
 
