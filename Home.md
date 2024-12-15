@@ -1,1 +1,1 @@
-Welcome to the `word.lua` wiki!
+Welcome to the `down.lua` wiki!
